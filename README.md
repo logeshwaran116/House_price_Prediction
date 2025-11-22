@@ -16,12 +16,15 @@ This project predicts house prices using multiple Machine Learning models and co
 | Random Forest | 0.948 | 0.589 |
 | Gradient Boosting | 0.893 | 0.548 |
 | XGBoost | 0.996 | 0.569 |
+| SVR | ❌ Removed |
 
 MAE:
+
 - Linear Regression: 716583.44
 - Random Forest: 793746.96
 - Gradient Boosting: 832082.82
 - XGBoost: 826035.75
+
 
 MAPE:
 - Linear Regression: 16%
@@ -30,9 +33,9 @@ MAPE:
 - XGBoost: 18%
 
 ## 🧠 Key Features
-- OrdinalEncoding
+- OneHotEncoding (categorical features)
 - Train/test evaluation
-- Multiple metric comparison (R², MAPE, MAE)
+- Multiple metric comparison (R², MAPE)
 - Visual model comparison graphs
 
 ## 🛠 Tech Stack
