@@ -53,6 +53,6 @@ MAPE:
 Python, Pandas, Numpy, Scikit-Learn, XGBoost, Matplotlib
 
 ## Google colab link
-![house_price_prediction][def]
+[house_price_prediction][def]
 
 [def]: https://colab.research.google.com/drive/1ViXcpIC0sZbLpCPmQhG7zEL_-bMWm4gA?usp=sharing
